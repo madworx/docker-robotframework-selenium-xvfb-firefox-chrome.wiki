@@ -1,7 +1,7 @@
 {
   "maintainer": "martin.kjellstrand@madworx.se",
   "org.label-schema.schema-version": "1.0",
-  "org.label-schema.vcs-ref": "2f2da6a",
+  "org.label-schema.vcs-ref": "9ca1f27",
   "org.label-schema.vcs-url": "https://github.com/madworx/docker-robotframework-selenium-xvfb-firefox-chrome.git",
   "org.madworx.software.chrome": "106.0.5249.119",
   "org.madworx.software.chromedriver": "106.0.5249.61",
