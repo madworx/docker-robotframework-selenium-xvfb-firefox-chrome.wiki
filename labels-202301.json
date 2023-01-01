@@ -1,0 +1,14 @@
+{
+  "maintainer": "martin.kjellstrand@madworx.se",
+  "org.label-schema.schema-version": "1.0",
+  "org.label-schema.vcs-ref": "6872ef8",
+  "org.label-schema.vcs-url": "https://github.com/madworx/docker-robotframework-selenium-xvfb-firefox-chrome.git",
+  "org.madworx.software.chrome": "108.0.5359.124",
+  "org.madworx.software.chromedriver": "108.0.5359.71",
+  "org.madworx.software.firefox": "108.0",
+  "org.madworx.software.geckodriver": "0.32.0",
+  "org.madworx.software.python": "3.10.9",
+  "org.madworx.software.robotframework": "6.0.1",
+  "org.madworx.software.seleniumlibrary": "6.0.0",
+  "org.madworx.software.xvfbrobot": "1.2.2"
+}
